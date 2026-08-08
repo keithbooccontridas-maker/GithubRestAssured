@@ -1,0 +1,9 @@
+config.properties
+target/
+test-output/
+*.log
+*.class
+.settings/
+.classpath
+.project
+.idea/
